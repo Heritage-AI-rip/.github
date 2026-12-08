@@ -25,7 +25,7 @@ Heritage cannot read the contents of your vault.
 
 ## Post-quantum security, verified mathematically
 
-No single compromise, not even by a quantum adversary, opens your vault.
+No single compromise, not even by a quantum adversary, opens your vault.<br>
 Machine-checked in Lean 4, assuming ideal primitives.
 
 **Heritage 1.0: Machine-Checked Post-Quantum Security of a Split-Custody Inheritance Protocol**<br>
