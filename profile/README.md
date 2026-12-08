@@ -23,6 +23,16 @@ Heritage AI is an end-to-end encrypted digital safe. It protects passwords, pass
 
 Heritage cannot read the contents of your vault.
 
+## Post-quantum security, verified mathematically
+
+No single compromise, not even by a quantum adversary, opens your vault.
+Machine-checked in Lean 4, assuming ideal primitives.
+
+**Heritage 1.0: Machine-Checked Post-Quantum Security of a Split-Custody Inheritance Protocol**<br>
+*No Single Compromise Opens the Vault*
+
+Read the proof (PDF) · The Lean proofs · [Full security model](https://heritage.rip/en/security.html#proof)
+
 ## Get the apps
 
 Choose your platform below. For installation notes, see [Heritage AI Apps](https://github.com/Heritage-AI-rip/heritage-apps).
