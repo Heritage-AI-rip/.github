@@ -29,7 +29,7 @@ Choose your platform below. For installation notes, see [Heritage AI Apps](https
 
 | Platform | Download or open |
 | --- | --- |
-| iOS | [Download on the App Store](https://apps.apple.com/app/heritage-ai/id6840551067) (not yet available in the EU: use the web app meanwhile) |
+| iOS | [Download on the App Store](https://apps.apple.com/app/heritage-ai/id6840551067) |
 | macOS | [Get Heritage for macOS](https://app.heritage.rip/download/macos) |
 | Android | [Get Heritage for Android](https://app.heritage.rip/download/android) |
 | Web app (PWA) | [Open the web app](https://app.heritage.rip/) |
