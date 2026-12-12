@@ -41,7 +41,7 @@ Choose your platform below. For installation notes, see [Heritage AI Apps](https
 | --- | --- |
 | iOS | [Download on the App Store](https://apps.apple.com/app/heritage-ai/id6840551067) |
 | macOS | [Get Heritage for macOS](https://app.heritage.rip/download/macos) |
-| Android | [Get Heritage for Android](https://app.heritage.rip/download/android) |
+| Android | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.heritage.mobile) |
 | Web app (PWA) | [Open the web app](https://app.heritage.rip/) |
 | Windows | [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9NV6RB4MDKSH) |
 
