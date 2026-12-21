@@ -31,7 +31,9 @@ Machine-checked in Lean 4, assuming ideal primitives.
 **Heritage 1.0: Machine-Checked Post-Quantum Security of a Split-Custody Inheritance Protocol**<br>
 *No Single Compromise Opens the Vault*
 
-Read the proof (PDF) · The Lean proofs · [Full security model](https://heritage.rip/en/security.html#proof)
+[Read the proof (PDF)](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-en.pdf) · [The Lean proofs](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/tree/main/formal) · [Zenodo](https://doi.org/10.5281/zenodo.25481404) · IACR ePrint · [Full security model](https://heritage.rip/en/security.html#proof)
+
+Also in [Italiano](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-it.pdf) · [Español](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-es.pdf) · [Français](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-fr.pdf) · [Deutsch](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-de.pdf) · [Português](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-pt.pdf) · [Русский](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-ru.pdf) · [中文](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-zh.pdf) · [日本語](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-ja.pdf) · [한국어](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-ko.pdf) · [العربية](https://github.com/Heritage-AI-rip/heritage-ai-post-quantum-formal-security/blob/main/papers/heritage-1.0/pdf/heritage-1.0-ar.pdf)
 
 ## Get the apps
 
